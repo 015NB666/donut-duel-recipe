@@ -19,7 +19,8 @@ def validate(text: str) -> str:
     instead of submitting a bad recipe. The recipe must stay complete
     but compact: exact amounts, timed steps, two glazes and three tips
     all have to fit, so every word earns its place and nothing is
-    repeated.
+    repeated. A recipe that a judge cannot actually cook from is just
+    a shopping list, so the steps carry their own times and temperatures.
     """
     recipe = text.strip()
     if not recipe:
